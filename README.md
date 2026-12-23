@@ -8,7 +8,7 @@
   <a href="https://www.npmjs.com/~nikhil-13">npm</a>
 </p>
 
-I build mobile apps end to end, from polished UI and real-time features to third-party integrations, CI/CD and App Store release. 3+ years, 10+ production apps, 4,000+ users across iOS and Android.
+I build mobile apps end to end, from polished UI and real-time features to third-party integrations, CI/CD and App Store release. 3+ years, 10+ production apps, 10,000+ users across iOS and Android.
 
 - 💼 Software Developer (React Native) at **Innovative Code Labs**, Mohali
 - 🤖 Lately: AI-powered apps (OpenAI, on-device Gemma), marketplaces and mobile release automation
